@@ -68,8 +68,16 @@ for developers to implement accessibility fallbacks for web features where neces
 
 ## Get Involved
 
+### Follow the Conversations
+As of 2026, we are discussing ACD across two main public, freely accessible forums:
+1. [The WebDX Community Group](https://www.w3.org/groups/cg/webdx/): In this group we are discussing the best way to include accessibility
+   data in Baseline, BCD and MDN.
+2. [The ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/): In this group we are discussing how we can expand the testing infrastructure
+   screen-reader tests for HTML-AAM elements, and including the data into ACD.
+
+### Funding
 If your organisation cares about accessibility and better tooling for developers,
 ACD is your chance to invest in infrastructure that makes the web work for everyone.
 
-**Sponsor**: [Open Collective](https://give.lolaslab.co)
+**Sponsor**: [Open Collective](https://opencollective.com/lolas-lab/projects/acd)
 **Email**: lola@lolaslab.co
