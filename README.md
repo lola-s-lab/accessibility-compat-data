@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **We've moved! Keep up to date with what we're doing on the [ACD website](https://acd.lolaslab.co).**
+
 # Accessibility Compat Data (ACD)
 
 ## What Is ACD?
